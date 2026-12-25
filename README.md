@@ -1,13 +1,90 @@
-# 💫 About Me:
-I'm a software engineering student at Laval University<br>AI\ML and robotics enthusiast<br>Project manager at CIA Artificial Intelligence Club Laval University<br>Currently working @Mirego<br>Looking for opportunities to learn more about robotics!
+<!-- studio:settings user=AmenOuannes theme=auto hl=2 border=hide light=github-light -->
+
+<!-- studio:banner -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/banner-dark.svg?text=Amen%20Ouannes&shape=waving&paint=timeGradient&animation=twinkling&section=header&height=180&fontSize=52" />
+    <img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/banner-light.svg?text=Amen%20Ouannes&shape=waving&paint=timeGradient&animation=twinkling&section=header&height=180&fontSize=52" alt="Amen Ouannes" />
+  </picture>
+</p>
+
+<!-- studio:split w=a -->
+<table>
+  <tr>
+    <td width="100%" valign="top">
+
+### 🙋‍♂️ About me
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/amenallah-massarra-ouannes) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amoua17@ulaval.ca) [![Portfolio](https://img.shields.io/badge/Portfolio-%2312100E.svg?&logo=vercel&logoColor=white)](https://my-portfolio-dun-three-32.vercel.app/)
+- Currently working on Forra  - AI platform for Manufacturing entreprises
+- Former IEEE Ulaval student branch president.
+- Former CIA ULaval project manager.
+- Interested in AI application architectures and MLOps.
 
+<img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/spacer.svg" width="854" height="1" alt="" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
+<img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/spacer.svg" width="854" height="1" alt="" />
+</td>
+  </tr>
+</table>
 
+<!-- studio:city light=green-animate dark=night-rainbow -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/card-city-dark.svg?light=green-animate&dark=night-rainbow" />
+    <img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/card-city-light.svg?light=green-animate&dark=night-rainbow" alt="3D contribution graph" />
+  </picture>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- studio:langs+streak -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/card-langs-dark.svg?layout=compact&langs_count=5" />
+    <img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/card-langs-light.svg?layout=compact&langs_count=5" alt="Top languages" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/card-streak-dark.svg" />
+    <img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/card-streak-light.svg" alt="GitHub streak" width="49%" />
+  </picture>
+</p>
+
+<!-- studio:socials -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/AmenOuannes"><img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/badge-linkedin-flat-square.svg?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://example.com"><img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/badge-website-flat-square.svg?style=flat-square" alt="Website" /></a>
+  <a href="mailto:AmenOuannes@example.com"><img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/badge-email-flat-square.svg?style=flat-square" alt="Email" /></a>
+</p>
+
+<!-- studio:now -->
+## 🧪 Currently working on
+
+- 🔭 Working on a personal software factory
+- 🌱 Learning GO
+- 🤝 Looking to help with open source
+
+<!-- studio:stack -->
+## Tech stack
+
+<p align="left">
+  <b>Developement</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/stack-developement-dark.svg?i=ts%2Creact%2Cpy%2Cjava%2Cvue%2Cjs%2Ccpp%2Cnodejs&perline=10" />
+    <img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/stack-developement-light.svg?i=ts,react,py,java,vue,js,cpp,nodejs&perline=10" alt="Developement: ts, react, py, java, vue, js, cpp, nodejs" width="75%" />
+  </picture>
+</p>
+
+<p align="left">
+  <b>DevOps and cloud</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/stack-devops-and-cloud-dark.svg?i=gcp%2Cterraform%2Clinux%2Caws%2Cazure%2Cdocker%2Cgithubactions%2Csentry%2Cgrafana&perline=10" />
+    <img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/stack-devops-and-cloud-light.svg?i=gcp,terraform,linux,aws,azure,docker,githubactions,sentry,grafana&perline=10" alt="DevOps and cloud: gcp, terraform, linux, aws, azure, docker, githubactions, sentry, grafana" width="75%" />
+  </picture>
+</p>
+
+<p align="left">
+  <b>AI and ML</b><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/stack-ai-and-ml-dark.svg?i=pytorch%2Ctensorflow%2Csklearn%2Copencv%2Canaconda%2Cfastapi&perline=10" />
+    <img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/stack-ai-and-ml-light.svg?i=pytorch,tensorflow,sklearn,opencv,anaconda,fastapi&perline=10" alt="AI and ML: pytorch, tensorflow, sklearn, opencv, anaconda, fastapi" width="75%" />
+  </picture>
+</p>
