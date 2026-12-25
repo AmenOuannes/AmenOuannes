@@ -50,7 +50,6 @@
 
 <!-- studio:socials -->
 <p align="center">
-  <a href="[[https://www.linkedin.com/in/AmenOuannes](https://www.linkedin.com/in/amenallah-massarra-ouannes/)](https://www.linkedin.com/in/amenallah-massarra-ouannes/)"><img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/badge-linkedin-flat-square.svg?style=flat-square" alt="LinkedIn" /></a>
   <a href="https://my-portfolio-dun-three-32.vercel.app/"><img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/badge-website-flat-square.svg?style=flat-square" alt="Website" /></a>
   <a href="mailto:amenouannes22@gmail.com"><img src="https://raw.githubusercontent.com/AmenOuannes/AmenOuannes/main/profile-assets/badge-email-flat-square.svg?style=flat-square" alt="Email" /></a>
 </p>
